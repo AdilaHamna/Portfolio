@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adila Hamna CA — Web Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0b24;--bg2:#171234;--card:#1e1842;--ink:#f3f0ff;--mut:#aaa3cf;--a:#ff7a59;--b:#c6f65a;--c:#8f7bff;--line:#ffffff1a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 'DM Sans',system-ui,sans-serif;}html,body{overflow-x:clip}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05}h2{font-size:clamp(2.2rem,6vw,4rem);margin-bottom:40px}
+a{color:inherit}.w{width:min(1120px,90%);margin:auto}section{padding:110px 0;position:relative}
+.js .rv{opacity:0;transform:translateY(44px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 0;transform:scaleX(0);background:linear-gradient(90deg,var(--a),var(--b));z-index:20}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:6px;border-radius:99px;background:#1e1842cc;backdrop-filter:blur(12px);border:1px solid var(--line);z-index:10;white-space:nowrap}
+nav a{text-decoration:none;font-size:.85rem;padding:7px 14px;border-radius:99px;transition:.25s}nav a:hover,nav a.on{background:var(--b);color:#141028}
+@media(max-width:520px){nav a{padding:6px 8px;font-size:.75rem}}
+</style>
+<div id="bar"></div>
+<nav><a href="#about">About</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+
+<style>
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:100px 0 80px}
+.layer{position:absolute;pointer-events:none;will-change:transform}
+.orb{border-radius:50%;filter:blur(60px);opacity:.55}
+.ghost{font:800 clamp(7rem,24vw,22rem)/1 'Bricolage Grotesque',sans-serif;color:transparent;-webkit-text-stroke:1px #ffffff17;white-space:nowrap;top:8%;left:-2%}
+.chip{font:700 .9rem ui-monospace,monospace;padding:10px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);box-shadow:0 20px 40px #0006}
+.chip span{display:block;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;position:relative}
+h1{font-size:clamp(3.6rem,10vw,7.5rem);font-weight:800;letter-spacing:-.03em}
+h1 i{display:block;font-style:normal;overflow:hidden;padding-bottom:.06em}h1 b{display:block;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+h1 i+i b{animation-delay:.15s;background:linear-gradient(90deg,var(--a),var(--c),var(--b),var(--a));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1s .15s cubic-bezier(.2,.8,.2,1) both,shine 8s linear infinite}
+@keyframes rise{from{transform:translateY(110%)}}@keyframes shine{to{background-position:300% 0}}
+.role{font-size:1.4rem;margin:18px 0;min-height:1.7em;color:var(--b);font-weight:700}.role::after{content:"|";animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.lead{color:var(--mut);max-width:48ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:13px 24px;border-radius:99px;text-decoration:none;font-weight:700;border:1px solid var(--line);transition:transform .25s}.btn:hover{transform:translateY(-4px)}.btn.p{background:var(--a);color:#1a0c07;border-color:var(--a)}
+.code{background:#120e2acc;border:1px solid var(--line);border-radius:18px;padding:22px;font:.85rem/2 ui-monospace,monospace;box-shadow:0 40px 80px #0008;transition:transform .2s;overflow-x:auto}
+.code .k{color:var(--c)}.code .s{color:var(--b)}.code .v{color:var(--a)}.dots{display:flex;gap:7px;margin-bottom:14px}.dots u{width:11px;height:11px;border-radius:50%;background:var(--a)}.dots u+u{background:var(--c)}.dots u+u+u{background:var(--b)}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.chip{display:none}}
+</style>
+<header class="hero">
+<div class="layer orb" data-speed=".25" data-mouse="30" style="width:420px;height:420px;background:var(--c);top:-100px;right:-60px"></div>
+<div class="layer orb" data-speed=".45" data-mouse="-40" style="width:320px;height:320px;background:var(--a);bottom:-80px;left:-90px"></div>
+<div class="layer ghost" data-speed=".6">DEVELOPER</div>
+<div class="layer chip" data-speed="-.35" data-mouse="50" style="top:18%;right:8%"><span>&lt;?php ?&gt;</span></div>
+<div class="layer chip" data-speed="-.55" data-mouse="-35" style="bottom:14%;left:47%"><span>WordPress</span></div>
+<div class="layer chip" data-speed="-.2" data-mouse="25" style="bottom:20%;right:4%"><span>{ CSS }</span></div>
+<div class="w grid">
+<div>
+<h1><i><b>Adila</b></i><i><b>Hamna CA</b></i></h1>
+<div class="role" id="role">Web Developer</div>
+<p class="lead">I build responsive, user-friendly and SEO-friendly business and educational websites with WordPress.</p>
+<div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="code" id="tilt"><div class="dots"><u></u><u></u><u></u></div>
+<span class="k">const</span> <span class="v">adila</span> = {<br>
+&nbsp;&nbsp;role: <span class="s">"Web Developer &amp; Trainer"</span>,<br>
+&nbsp;&nbsp;at: <span class="s">"AppletLogic"</span>,<br>
+&nbsp;&nbsp;stack: [<span class="s">"WordPress"</span>, <span class="s">"PHP"</span>, <span class="s">"JS"</span>],<br>
+&nbsp;&nbsp;also: <span class="s">"Software Testing"</span><br>
+};</div>
+</div>
+</header>
+
+<style>
+.band{overflow:hidden;background:var(--b);color:#141028;padding:14px 0;transform:rotate(-1.5deg) scale(1.03);position:relative;z-index:2}
+.track{display:flex;width:max-content;animation:run 28s linear infinite;font:800 1.5rem 'Bricolage Grotesque',sans-serif}.track span{padding-right:40px;white-space:nowrap}@keyframes run{to{transform:translateX(-50%)}}
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:50px}.big{font-size:clamp(1.15rem,2.2vw,1.5rem)}
+.facts{display:grid;gap:14px}.fact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}.fact small{color:var(--mut);display:block}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<div class="band" aria-hidden="true"><div class="track"><span>WordPress ✦ Elementor Pro ✦ Custom Themes ✦ PHP ✦ JavaScript ✦ ACF ✦ Meta Box ✦ Django ✦</span><span>WordPress ✦ Elementor Pro ✦ Custom Themes ✦ PHP ✦ JavaScript ✦ ACF ✦ Meta Box ✦ Django ✦</span></div></div>
+<section id="about"><div class="w two">
+<div class="rv"><h2>About me</h2><p class="big">Web Developer with experience in business and educational websites. I work with custom theme development, Elementor Pro, PHP, HTML, CSS, JavaScript, and dynamic sites built with CPT, ACF and Meta Box. I'm passionate about responsive, user-friendly, SEO-friendly websites and keep expanding my technical skills.</p></div>
+<div class="facts">
+<div class="fact rv"><small>Education · 2022 – 2025</small><b>B.Sc. Computer Science</b><br>Calicut University<br><small>Programming, data structures, software engineering, web development, databases and OOP.</small></div>
+<div class="fact rv" style="--d:.1s"><small>Certification · Sep – Nov 2025</small><b>Manual &amp; Automation Software Testing (ISTQB syllabus)</b><br>Q Test Software Solutions<br><small>SDLC and STLC, test scenarios and cases, defect reports, TestNG, Selenium hybrid framework, Page Object Model, data-driven and modular testing.</small></div>
+<div class="fact rv" style="--d:.2s"><small>Languages</small><b>English</b> (Proficient) · <b>Malayalam</b> (Native)</div>
+</div></div></section>
+
+<style>
+#work{background:var(--bg2)}.line{position:relative;padding-left:34px}.line::before,#fill{content:"";position:absolute;left:5px;top:0;bottom:0;width:2px;background:var(--line)}#fill{background:linear-gradient(var(--a),var(--b));transform-origin:top;z-index:1}
+.job{position:relative;margin-bottom:34px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}.job::before{content:"";position:absolute;left:-35px;top:34px;width:14px;height:14px;border-radius:50%;background:var(--a);z-index:2}
+.job em{color:var(--b);font-style:normal;font-weight:700;font-size:.9rem}.job h3{font-size:1.6rem;margin:6px 0}.job ul{margin:14px 0 0 18px;color:var(--mut)}
+</style>
+<section id="work"><div class="w"><h2 class="rv">Experience</h2><div class="line"><div id="fill"></div>
+<article class="job rv"><em>October 2025 – Present</em><h3>Web Developer &amp; Trainer</h3><p>AppletLogic EdTech Company</p><ul>
+<li>Develop and customize responsive WordPress websites using Elementor and custom themes</li><li>Build dynamic websites with Custom Post Types, ACF and Meta Box</li><li>Convert Figma designs into fully functional WordPress websites</li><li>Create custom templates using PHP, HTML, CSS, JavaScript and jQuery</li><li>Optimize performance and apply basic SEO best practices</li><li>Integrate Contact Form 7, SMTP and other plugins</li><li>Manage deployment, maintenance and bug fixing</li></ul></article>
+<article class="job rv"><em>May 2025 – August 2025</em><h3>Web Developer Intern</h3><p>Acodez IT Solutions</p><ul>
+<li>Developed responsive web applications with HTML, CSS, JavaScript and modern frameworks</li><li>Built and customized WordPress websites using Elementor and custom themes</li><li>Created custom WordPress themes from scratch</li><li>Collaborated with the development team on client projects and maintenance</li><li>Joined code reviews and learned industry best practices</li></ul></article>
+</div></div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}@media(max-width:380px){.sk{grid-template-columns:1fr}}
+.box{background:radial-gradient(260px at var(--x,-300px) var(--y,-300px),#8f7bff40,transparent),var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}.box h3{margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{padding:6px 13px;border-radius:99px;border:1px solid var(--line);font-size:.88rem;transition:.2s}.tags span:hover{background:var(--b);color:#141028;transform:translateY(-3px)}
+</style>
+<section id="skills"><div class="w"><h2 class="rv">Skills</h2><div class="sk" id="sk"></div></div></section>
+
+<style>
+#projects{background:var(--bg2)}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-bottom:90px}.pr:nth-of-type(even) .shot{order:2}
+.shot{height:290px;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line);background:linear-gradient(135deg,var(--g1),var(--g2))}
+.shot strong{position:absolute;inset:-60px 0;display:grid;place-items:center;font:800 clamp(2.4rem,5vw,3.8rem)/1 'Bricolage Grotesque',sans-serif;color:#fff;text-align:center;text-shadow:0 10px 30px #0005;will-change:transform}
+.shot::before{content:"";position:absolute;width:220px;height:220px;border:36px solid #ffffff26;border-radius:50%;right:-60px;bottom:-60px}
+.pr h3{font-size:1.9rem;margin-bottom:10px}.pr ul{margin:0 0 16px 18px;color:var(--mut)}.pr .go{color:var(--b);font-weight:700}
+@media(max-width:820px){.pr{grid-template-columns:1fr;gap:22px}.pr:nth-of-type(even) .shot{order:0}.shot{height:210px}}
+</style>
+<section id="projects"><div class="w"><h2 class="rv">Projects</h2><div id="pj"></div></div></section>
+
+<style>
+#contact{text-align:center;overflow:hidden}#contact h2{font-size:clamp(2.6rem,8vw,6rem)}
+.cs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;position:relative}.cs a{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;overflow-wrap:anywhere;transition:.25s}.cs a:hover{border-color:var(--b);transform:translateY(-6px)}.cs small{display:block;color:var(--mut)}
+footer{text-align:center;padding:24px;color:var(--mut);border-top:1px solid var(--line);font-size:.85rem}
+</style>
+<section id="contact"><div class="layer orb" data-speed=".2" data-rel style="width:380px;height:380px;background:var(--c);left:30%;top:20%;opacity:.3"></div><div class="w">
+<h2 class="rv">Let's build<br>something.</h2><div class="cs rv">
+<a href="mailto:adilahamna4@gmail.com"><small>Email</small>adilahamna4@gmail.com</a>
+<a href="tel:+918606541301"><small>Phone</small>8606541301</a>
+<a href="https://github.com/AdilaHamna" target="_blank" rel="noopener"><small>GitHub</small>github.com/AdilaHamna</a>
+<a href="https://www.linkedin.com/in/adila-hamna-ca" target="_blank" rel="noopener"><small>LinkedIn</small>in/adila-hamna-ca</a>
+</div></div></section>
+<footer>© 2026 Adila Hamna CA</footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const skills=[["Languages","Python,C,HTML,CSS,JavaScript,PHP,SQL,Java"],["Frameworks & Libraries","Django,Flutter (Basic),TestNG,Hybrid Framework"],["CMS & Page Builders","WordPress,Elementor,Custom WordPress Themes"],["Tools & Technologies","Git,SQLite,SQLite3,VS Code,REST APIs,MySQL,Jira,JMeter"],["Core Concepts","OOP,SDLC,STLC,Bug Life Cycle,Database Design,Web Development,Responsive Design,API Development,WordPress Development,Data Driven,TestNG,Software Testing"]];
+$('#sk').innerHTML=skills.map(([t,l],i)=>`<div class="box rv" style="--d:${i*.08}s"><h3>${t}</h3><div class="tags">${l.split(',').map(s=>`<span>${s}</span>`).join('')}</div></div>`).join('');
+const projects=[
+["E-Learning Platform","","#6d4bff","#ff7a59","Python · Django · Flutter · SQLite3 · 2025 – Present",["Online education with interactive courses, video lectures and quizzes","User registration, course management and progress tracking","Admin module for content management and administration","Flutter mobile apps for students and faculty","Django backend API with SQLite3","Responsive, accessible and intuitive interface"]],
+["Alasrar","https://alasrar.sa/","#0f766e","#84cc16","Business website · WordPress, Elementor",["Developed a responsive business website","Customized pages, built responsive layouts and optimized performance"]],
+["Brandora","https://www.brandorauae.com/","#be185d","#f59e0b","Business website · WordPress",["Built a modern website with custom layouts and responsive design","Integrated forms and optimized the user experience"]],
+["Dairyzone","https://dairyzone.ae/","#1d4ed8","#22d3ee","Business website · WordPress",["Developed a responsive site with custom sections and WordPress functionality","Improved performance and mobile responsiveness"]],
+["AppletLogic","https://appletlogic.com/","#7e22ce","#ec4899","Educational institution website · Elementor Pro",["Dynamic institution website","Course management with Custom Post Types, dynamic templates and course filtering","Testimonials, FAQs, enquiry forms and responsive design"]],
+["AppletLogic Service","https://appletlogictechnologies.com/","#c2410c","#7c3aed","Service website · WordPress, Antigravity",["Dynamic service-based website built using Antigravity","Custom Post Types, dynamic content and structured service pages","Gravity Forms for enquiries and lead collection","Responsive across desktop, tablet and mobile"]]];
+$('#pj').innerHTML=projects.map(([n,u,a,b,m,l])=>`<article class="pr rv"><div class="shot" style="--g1:${a};--g2:${b}"><strong>${n.replace(' ','<br>')}</strong></div><div><h3>${n}</h3><p>${m}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${u?`<a class="go" href="${u}" target="_blank" rel="noopener">Visit website ↗</a>`:''}</div></article>`).join('');
+
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});$$('.rv').forEach(e=>io.observe(e))}
+
+let mx=0,my=0,tick=false;
+function paint(){tick=false;const y=scrollY,h=innerHeight;
+$('#bar').style.transform=`scaleX(${y/Math.max(1,document.documentElement.scrollHeight-h)})`;
+let cur='';$$('section').forEach(s=>{if(s.getBoundingClientRect().top<h*.4)cur=s.id});$$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+cur));
+if(calm)return;
+$$('[data-speed]').forEach(el=>{const s=+el.dataset.speed,m=+el.dataset.mouse||0;const base='rel' in el.dataset?el.parentElement.getBoundingClientRect().top:y;el.style.transform=`translate3d(${mx*m}px,${base*s+my*m}px,0)`});
+$$('.shot').forEach(s=>{const r=s.getBoundingClientRect();s.firstChild.style.transform=`translateY(${Math.max(-55,Math.min(55,(r.top+r.height/2-h/2)*-.12))}px)`});
+const l=$('.line').getBoundingClientRect();$('#fill').style.transform=`scaleY(${Math.min(1,Math.max(0,(h*.7-l.top)/l.height))})`}
+const req=()=>{if(!tick){tick=true;requestAnimationFrame(paint)}};
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||calm)return;mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;$('#tilt').style.transform=`perspective(900px) rotateY(${mx*12}deg) rotateX(${-my*10}deg)`;req()});
+$$('.box').forEach(b=>b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--x',e.clientX-r.left+'px');b.style.setProperty('--y',e.clientY-r.top+'px')}));
+paint();
+
+const roles=["Web Developer","WordPress Developer","Trainer","Software Testing Certified"];let r=0,n=roles[0].length,d=-1;
+function type(){n+=d;$('#role').textContent=roles[r].slice(0,n);let w=65;if(n===0){d=1;r=(r+1)%roles.length;w=250}else if(n===roles[r].length){d=-1;w=1600}setTimeout(type,w)}
+if(!calm)setTimeout(type,2000);
+</script>
+</body>
+</html>
